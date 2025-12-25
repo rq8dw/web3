@@ -1,0 +1,607 @@
+body {
+    font-family: cursive;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+#main_container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: stretch;
+    min-height: 100vh;
+    width: 100%;
+    background-color: #f9f9f9;
+}
+
+#lab {
+    font-family: cursive;
+    color: #333;
+    font-size: 18px;
+    text-align: center;
+    padding: 15px;
+    background-color: #f5f5f5;
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 20px;
+    border-radius: 0;
+}
+
+#lab h1 {
+    color: #7289DA;
+    margin: 0;
+    font-size: 20px;
+}
+
+#lab h2 {
+    color: #cccccc;
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+#container_with_image {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+#container_with_home_button {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    margin: 15px 20px 0 0;
+    padding: 0;
+}
+
+#logout {
+    width: 40px;
+    height: 40px;
+    border: none;
+    background-color: #7289DA;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#logout:hover {
+    background-color: #5B6EAE;
+}
+
+#canvas_container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 1200px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#left_column {
+    flex: 0 0 auto;
+    width: 400px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    box-sizing: border-box;
+}
+
+#main_canvas {
+    flex: 0 0 auto;
+    width: 400px;
+    background-color: #2c3e50;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#main_canvas canvas {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin: 0;
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+#history_header {
+    display: block;
+    background-color: #f5f5f5;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 18px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-align: center;
+    color: #7289DA;
+    border: 1px solid #ddd;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#main_form {
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin-top: 0;
+    width: 100%;
+}
+
+#main_form h4 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #7289DA;
+    font-size: 18px;
+}
+
+#main_form .label_name {
+    margin-right: 12px;
+    color: #333;
+    font-size: 16px;
+}
+
+#choice_of_x,
+#choice_of_r,
+#choice_of_y {
+    margin: 12px 0;
+    position: relative;
+    width: 100%;
+}
+
+#label_input_container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#label_input_container .label_name {
+    flex: 0 0 120px;
+    min-width: 120px;
+    text-align: left;
+}
+
+.p-inputtext {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: #ffffff;
+    color: #333;
+    font-family: cursive;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.p-inputtext:focus {
+    outline: none;
+    border-color: #7289DA;
+}
+
+#button_container {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+#button_container button {
+    flex: 1;
+    background-color: #7289DA;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: cursive;
+    transition: background-color 0.3s;
+}
+
+#button_container button:hover {
+    background-color: #5B6EAE;
+}
+
+#button_container button:first-child {
+    margin-right: 0;
+}
+
+.login_form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+    margin: 60px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.login_form input[type="text"],
+.login_form input[type="password"] {
+    font-family: cursive;
+    font-size: 16px;
+    background-color: #ffffff;
+    color: #333;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.login_form input[type="text"]:focus,
+.login_form input[type="password"]:focus {
+    outline: none;
+    border-color: #7289DA;
+}
+
+.form_group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    position: relative;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.form_group label {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #7289DA;
+    font-weight: 600;
+}
+
+#table_container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    font-size: 13px;
+    text-align: center;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0;
+    table-layout: fixed;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px 8px;
+    text-align: center;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+th {
+    background-color: #7289DA;
+    color: white;
+    font-weight: 600;
+}
+
+td {
+    background: #ffffff;
+    color: #333;
+}
+
+.status {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#hit {
+    color: #79D34A;
+}
+
+#miss {
+    color: #BC2929;
+}
+
+.error_container {
+    min-height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.error_base {
+    font-weight: bold;
+    font-family: cursive;
+    width: 100%;
+    color: #ff4444;
+    font-size: 14px;
+    white-space: nowrap;
+    position: static;
+    opacity: 0;
+}
+
+.error {
+    position: absolute;
+    bottom: -26px;
+    text-align: left;
+    color: #ff4444;
+}
+
+#server_error {
+    position: static;
+    text-align: center;
+    margin-top: 20px;
+    color: #ff4444;
+}
+
+#canvas_error {
+    text-align: center;
+    margin-top: 13px;
+    color: #ff4444;
+}
+
+.error.show, #server_error.show, #canvas_error.show {
+    animation: fadeInAndFadeOut 4s forwards;
+}
+
+@keyframes fadeInAndFadeOut {
+    0% {
+        opacity: 0;
+        animation-timing-function: ease-in;
+    }
+    25% {
+        opacity: 1;
+        animation-timing-function: ease-out;
+    }
+    75% {
+        opacity: 1;
+        animation-timing-function: ease-in;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+/* Адаптивность для планшетов */
+@media (min-width: 700px) and (max-width: 1060px) {
+    body {
+        font-size: 16px;
+    }
+
+    #canvas_container {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    #left_column {
+        width: 100%;
+        max-width: 600px;
+        align-items: stretch;
+    }
+
+    #main_form {
+        align-items: stretch;
+        width: 100%;
+    }
+
+    #main_canvas {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    table {
+        margin: 0 auto;
+        max-width: 100%;
+        font-size: 14px;
+    }
+
+    .error_base {
+        font-size: 14px;
+    }
+
+    .login_form {
+        margin: 40px auto;
+        padding: 20px;
+    }
+}
+
+/* Адаптивность для мобильных */
+@media (max-width: 699px) {
+    body {
+        font-size: 14px;
+    }
+
+    #lab {
+        padding: 10px;
+        margin-bottom: 10px;
+    }
+
+    #lab h1 {
+        font-size: 16px;
+    }
+
+    #lab h2 {
+        font-size: 14px;
+    }
+
+    #container_with_home_button {
+        margin-top: 10px;
+        margin-right: 10px;
+    }
+
+    #logout {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+
+    #canvas_container {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+        gap: 15px;
+    }
+
+    #left_column {
+        width: 100%;
+        max-width: 100%;
+        padding: 15px;
+        align-items: stretch;
+    }
+
+    #main_form {
+        width: 100%;
+        align-items: stretch;
+        font-size: 14px;
+    }
+
+    #main_canvas {
+        max-width: 100%;
+        padding: 15px;
+    }
+
+    #main_canvas canvas {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    #button_container {
+        flex-direction: column;
+    }
+
+    #button_container button {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    #history_header {
+        font-size: 18px;
+        margin-top: 20px;
+        padding: 6px 12px;
+    }
+
+    table {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px 4px;
+    }
+
+    .login_form {
+        padding: 20px;
+        margin: 20px auto;
+        width: 90%;
+        max-width: 400px;
+    }
+
+    .form_group label {
+        margin-bottom: 8px;
+        font-size: 14px;
+    }
+
+    .login_form input[type="text"],
+    .login_form input[type="password"] {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .error_base {
+        font-size: 12px;
+    }
+
+    .p-inputtext {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+
+/* Очень маленькие экраны */
+@media (max-width: 300px) {
+    body {
+        font-size: 12px;
+    }
+
+    #lab {
+        margin: 5px;
+        padding: 8px;
+    }
+
+    #lab h1 {
+        font-size: 14px;
+    }
+
+    #lab h2 {
+        font-size: 12px;
+    }
+
+    #container_with_home_button {
+        margin-right: 5px;
+    }
+
+    #logout {
+        width: 30px;
+        height: 30px;
+        font-size: 14px;
+    }
+
+    #button_container button {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 4px 2px;
+        font-size: 10px;
+    }
+
+    .login_form {
+        padding: 15px;
+        width: 95%;
+    }
+
+    .login_form input[type="text"],
+    .login_form input[type="password"] {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    #main_form {
+        font-size: 12px;
+    }
+
+    .p-inputtext {
+        font-size: 12px;
+        padding: 6px;
+    }
+}
